@@ -1,0 +1,31 @@
+{
+  "name": "weekly-email-automation",
+  "version": "1.0.0",
+  "description": "Automated weekly email sender with Slack approval",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "send-email": "ts-node src/send-email.ts",
+    "dev": "ts-node src/send-email.ts",
+    "test": "ts-node src/send-email.ts"
+  },
+  "keywords": [
+    "email",
+    "automation",
+    "slack"
+  ],
+  "author": "Louisa Ferguson <louisaferguson@spotify.com>",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/node-fetch": "^2.6.13",
+    "@types/nodemailer": "^6.4.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  }
+}
