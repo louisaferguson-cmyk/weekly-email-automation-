@@ -280,3 +280,4 @@ weekly-email-automation/
 ---
 
 Built with ❤️ for the GCM Wrapped team
+
